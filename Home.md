@@ -25,7 +25,7 @@ _Travis CI est un logiciel libre d'intégration continue. Il fournit un service 
 ***
 ![Fichier Travis-ci.yml](https://github.com/salim78/salimAl/blob/master/images/yml.png)
 ***
-Dans ce fichier de configuration j'ai spécifier que le déploiement se fait uniquement si le push est fait sur la branche master ou bien après un merge sur le branche matser.
+Dans ce fichier de configuration j'ai mis **une condition** : le déploiement se fait uniquement si le push est fait sur la branche master ou bien après un merge sur la branche matser.
 
 ### Heroku 
 ***
