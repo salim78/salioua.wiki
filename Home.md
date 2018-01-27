@@ -3,6 +3,10 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 
 ![Image Pipline](https://github.com/salim78/salioua/blob/master/images/pipline.png)
 
+### **Information sur le projet**
+* GitHub: https://github.com/salim78/saliou
+* Travis: https://travis-ci.org/salim78/salioua
+* Heroku: j'ai mis une image montrant le déploiement sur Héroku (Figue 1).
 ### **Démarche:**
 L'intégration continue objet de ce travail, sera une pipeline qui assure les principales étapes : compiler--> Tester --> Package --> Vérifier --> déployer, les premiers étapes sont assurés par le Travis-CI, alors que le dernier étape est assuré par le Heroku.
 
