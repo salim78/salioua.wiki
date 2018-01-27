@@ -1,8 +1,8 @@
 ### **Introduction**
 Le présent travail consiste à mettre en oeuvre une intégration continue (CI) en utilisant un service web d'hébergement et de gestion de développement de logiciels **(GITHUB)**, un système d'intégration continue **(TARVIS-CI)** et un système de déploiement **(HEROKU)**. cette intégration continue sera appliquée sur une partie d'un projet Maven conçu et développé auparavant en langage Java, pour la création des enveloppes à partir d'un nuage de points, la partie sélectionnée pour ce travail consiste à la création de l'enveloppe Bounding Box pour un nuage de points.
 
-![Image Pipline](https://github.com/salim78/test1/blob/master/image/aa1.bmp)
-   ### Pipeline Continuous Intergation
+![Image Pipline](https://github.com/salim78/salioua/blob/master/images/pipline.png)
+
 ### **Démarche:**
 L'intégration continue objet de ce travail, sera une pipeline qui assure les principales étapes : compiler--> Tester --> Package --> Vérifier --> déployer, les premiers étapes sont assurés par le Travis-CI, alors que le dernier étape est assuré par le Heroku.
 
@@ -37,4 +37,7 @@ Dans ce fichier de configuration j'ai spécifier que le déploiement se fait uni
 ### quelques configuration dans Heroku:
 * Huroku offre la possibilité d'un déploiement automatique.
 * Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_.
+***
+![Fichier Travis-ci.yml](https://github.com/salim78/salioua/blob/master/images/heroku.png)
+***
 
