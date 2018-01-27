@@ -1,6 +1,8 @@
 ### **Introduction**
 Le présent travail consiste à mettre en oeuvre une intégration continue (CI) en utilisant un service web d'hébergement et de gestion de développement de logiciels **(GITHUB)**, un système d'intégration continue **(TARVIS-CI)** et un système de déploiement **(HEROKU)**. cette intégration continue sera appliquée sur une partie d'un projet Maven conçu et développé auparavant en langage Java, pour la création des enveloppes à partir d'un nuage de points, la partie sélectionnée pour ce travail consiste à la création de l'enveloppe Bounding Box pour un nuage de points.
 
+![Image Pipline](https://github.com/salim78/test1/blob/master/image/aa1.bmp)
+   ### Pipeline Continuous Intergation
 ### **Démarche:**
 L'intégration continue objet de ce travail, sera une pipeline qui assure les principales étapes : compiler--> Tester --> Package --> Vérifier --> déployer, les premiers étapes sont assurés par le Travis-CI, alors que le dernier étape est assuré par le Heroku.
 
@@ -14,7 +16,10 @@ Comme cité-supra, le travail est effectué autour des trois outils Github, Tarv
 _Travis CI est un logiciel libre d'intégration continue. Il fournit un service en ligne utilisé pour compiler, tester et déployer le code source des logiciels développés, notamment en lien avec le service d'hébergement du code source GitHub. Le logiciel est publié sous licence MIT. Sa configuration s'effectue en YAML._  wikipédia
 * Connexion au site https://travis-ci.org/ on utilisant le compte Github.
 * Choix de mon répertoire Github liés à mon projet.
-* Activation des deux options _Build Pushed Braches_ et _Build Pushed Pull Requests_ 
+* Activation des deux options _Build Pushed Braches_ et _Build Pushed Pull Requests_.
+***
+![Image Pipline](https://github.com/salim78/salioua/blob/master/images/Travis.png)
+***
 * Configuration du Tarvis-ci au travers le fichier .travis.yml.
 
 ***
@@ -32,5 +37,4 @@ Dans ce fichier de configuration j'ai spécifier que le déploiement se fait uni
 ### quelques configuration dans Heroku:
 * Huroku offre la possibilité d'un déploiement automatique.
 * Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_.
-![Image Pipline](https://github.com/salim78/test1/blob/master/image/aa1.bmp)
-   ### Pipeline Continuous Intergation
+
