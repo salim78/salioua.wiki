@@ -4,7 +4,7 @@ Le présent travail consiste à mettre en oeuvre une intégration continue (CI) 
 ![Image Pipline](https://github.com/salim78/salioua/blob/master/images/pipline.png)
 
 ### **Information sur le projet**
-* GitHub: https://github.com/salim78/saliou
+* GitHub: https://github.com/salim78/salioua
 * Travis: https://travis-ci.org/salim78/salioua
 * Heroku: j'ai mis une image montrant le déploiement sur Héroku (Figue 1).
 ### **Démarche:**
