@@ -39,9 +39,14 @@ Dans ce fichier de configuration j'ai mis **une condition** : le déploiement se
 * Connexion au serveur on utilisant l'adresse Email et le mot de passe (un compte Heroku crée dans l'étape 1).
 * Création d'une application Heroku qui va recevoir notre code source.
 ### quelques configuration dans Heroku:
-* Huroku offre la possibilité d'un déploiement automatique.
-* Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_.
+* Huroku offre la possibilité d'un déploiement automatique. Figure1.
+* Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_. Figure 1
 ***
+Figure 1
 ![Fichier Travis-ci.yml](https://github.com/salim78/salioua/blob/master/images/heroku.png)
+***
+***
+Figure 2
+![Fichier Travis-ci.yml](https://github.com/salim78/salioua/blob/master/images/Heruko_Deploy.png)
 ***
 
