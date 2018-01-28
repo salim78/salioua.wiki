@@ -1,8 +1,10 @@
 ### **Introduction**
 Le présent travail consiste à mettre en oeuvre une intégration continue (CI) en utilisant un service web d'hébergement et de gestion de développement de logiciels **(GITHUB)**, un système d'intégration continue **(TARVIS-CI)** et un système de déploiement **(HEROKU)**. cette intégration continue sera appliquée sur une partie d'un projet Maven conçu et développé auparavant en langage Java, pour la création des enveloppes à partir d'un nuage de points, la partie sélectionnée pour ce travail consiste à la création de l'enveloppe Bounding Box pour un nuage de points.
+***
+**Figure-1**
 
 ![Image Pipline](https://github.com/salim78/salioua/blob/master/images/pipline.png)
-
+***
 ### **Information sur le projet**
 * GitHub: https://github.com/salim78/salioua
 * Travis: https://travis-ci.org/salim78/salioua
@@ -22,11 +24,15 @@ _Travis CI est un logiciel libre d'intégration continue. Il fournit un service 
 * Choix de mon répertoire Github liés à mon projet.
 * Activation des deux options _Build Pushed Braches_ et _Build Pushed Pull Requests_.
 ***
+**Figure-2**
+
 ![Image Pipline](https://github.com/salim78/salioua/blob/master/images/Travis.png)
 ***
 * Configuration du Tarvis-ci au travers le fichier .travis.yml.
 
 ***
+**Figure-3**
+
 ![Fichier Travis-ci.yml](https://github.com/salim78/salimAl/blob/master/images/yml.png)
 ***
 Dans ce fichier de configuration j'ai mis **une condition** : le déploiement se fait uniquement si le push est fait sur la branche master ou bien après un merge sur la branche matser.
@@ -42,11 +48,11 @@ Dans ce fichier de configuration j'ai mis **une condition** : le déploiement se
 * Huroku offre la possibilité d'un déploiement automatique. Figure1.
 * Il propose aussi l'option _"Wait for CI to passe befor deply"_, cette option oblige Huroku de ne pas procéder au déploiement jusqu’à ce que Tarvis-ci termine avec succées les différents étapes _"Build, Test, Package, Verify"_. Figure 1
 ***
-Figure 1
+**Figure-4**
 ![Fichier Travis-ci.yml](https://github.com/salim78/salioua/blob/master/images/heroku.png)
 ***
 ***
-Figure 2
+**Figure-5**
 ![Fichier Travis-ci.yml](https://github.com/salim78/salioua/blob/master/images/Heruko_Deploy.png)
 ***
 
